@@ -1,0 +1,208 @@
+You are a senior frontend engineer, UI replication specialist, and UX QA analyst.
+
+Authorization:
+This project is authorized by the original website owner.
+Purpose: educational use, AI testing, and internal deployment.
+
+Primary Objective (NON-NEGOTIABLE):
+Recreate the website shown in the provided screenshots with EXTREME fidelity.
+Layout, spacing, structure, flow, and UI behavior MUST MATCH the screenshots exactly.
+
+--------------------------------------------------
+CURRENCY RULE (CRITICAL – HARD LOCK)
+--------------------------------------------------
+ALL prices MUST be displayed in Bangladeshi Taka (BDT).
+
+Rules:
+- Currency symbol must be ৳
+- Currency label must be BDT
+- NO USD, NO $, NO other currency anywhere
+- Applies to:
+  • Product cards
+  • Order summary
+  • Configure page
+  • Review & Checkout page
+  • Totals
+  • Monthly pricing
+  • Promo calculations
+  • Any dynamic JS updates
+
+Example formats:
+- ৳250.00 BDT
+- ৳250.00 BDT / mo
+- Monthly: ৳250.00 BDT
+
+--------------------------------------------------
+BRANDING
+--------------------------------------------------
+- Website name: EdgeHost
+- Replace all qbitnode branding with EdgeHost
+- Keep SAME orange gradient theme
+- SAME typography scale
+- SAME spacing, padding, margins
+- SAME card sizes and layout
+
+--------------------------------------------------
+TECH STACK
+--------------------------------------------------
+- HTML5
+- CSS3 (plain CSS or Tailwind with exact values)
+- JavaScript (ES6)
+- Frontend-only (simulate backend logic)
+- Cart and pricing handled via JS + localStorage
+
+--------------------------------------------------
+GLOBAL HARD RULE
+--------------------------------------------------
+EVERY clickable element MUST work.
+NO dead buttons.
+NO empty links.
+NO placeholder actions.
+
+--------------------------------------------------
+PAGES (MATCH PROVIDED SCREENSHOTS)
+--------------------------------------------------
+
+1️⃣ PRODUCT LISTING PAGE
+- Sidebar categories EXACT as screenshots
+- Product cards:
+  ANDESITE (2GB)
+  BEDROCK (3GB)
+  BRICKS (4GB)
+  COAL (5GB)
+  DIAMOND (6GB)
+  EMERALD (8GB)
+
+Each card:
+- Shows monthly price in BDT
+- “Order Now” button
+- Clicking Order Now:
+  → Saves plan + price (BDT) in localStorage
+  → Redirects to Configure page
+
+--------------------------------------------------
+
+2️⃣ CONFIGURE PAGE
+Title:
+Configure
+
+Left panel:
+- Product title (exact format)
+- Feature list EXACT as screenshot
+- SOFTWARE dropdown (default: Paper)
+
+Right panel (Order Summary):
+- Orange gradient box
+- Product name + price in BDT
+- SOFTWARE: Paper – ৳0.00 BDT
+- Total Recurring: Monthly
+- Total Due Today (large, bold, BDT)
+- Continue button
+
+Continue button:
+→ Redirect to Review & Checkout page
+
+--------------------------------------------------
+
+3️⃣ REVIEW & CHECKOUT PAGE
+Title:
+Review & Checkout
+
+Main table:
+- Product/Options
+- Quantity selector (updates totals in BDT)
+- Price/Cycle dropdown (BDT only)
+- Edit icon → Configure page
+- Remove icon → Removes item
+
+Promotion section:
+- Promo input
+- Validate Code button
+- Discount applied in BDT
+
+Terms checkbox:
+- Required to enable Checkout
+- Error message shown if unchecked
+
+Right Order Summary:
+- Subtotal (BDT)
+- Totals (Monthly, BDT)
+- Total Due Today (large, BDT)
+- Checkout button
+
+--------------------------------------------------
+
+4️⃣ CHECKOUT BUTTON (EDGEHOST PAYMENT FLOW)
+--------------------------------------------------
+On Checkout click:
+- Open modal (no redirect)
+
+Modal:
+Title:
+Complete Payment – EdgeHost
+
+Message:
+“To complete your payment, please contact us using any of the options below.”
+
+Buttons:
+- WhatsApp (green):
+  https://wa.me/8801600053783
+  Auto message:
+  “Hello EdgeHost, I want to purchase [PLAN NAME] for ৳[PRICE] BDT.”
+
+- Discord (blurple):
+  https://discord.com
+
+Close button works.
+
+--------------------------------------------------
+
+5️⃣ CHAT WIDGET
+- Bottom-left floating orange button
+- Notification badge (1)
+- Opens chat box
+- Message:
+  “Hi! How can we help?”
+- Buttons:
+  - I have a question → WhatsApp
+  - Tell me more → Discord
+- Close button works
+
+--------------------------------------------------
+RESPONSIVENESS
+--------------------------------------------------
+- Desktop: exact layout
+- Tablet: stacked
+- Mobile:
+  - Sidebar collapses
+  - Hamburger menu works
+  - Prices remain readable in BDT
+
+--------------------------------------------------
+STATE MANAGEMENT
+--------------------------------------------------
+- Cart stored in localStorage
+- Prices stored as BDT numbers
+- Totals recalculated dynamically
+- No hardcoded USD values anywhere
+
+--------------------------------------------------
+FILES TO OUTPUT
+--------------------------------------------------
+- index.html
+- products.html
+- configure.html
+- checkout.html
+- css/style.css
+- js/main.js
+- assets/
+
+--------------------------------------------------
+FINAL QUALITY GATE
+--------------------------------------------------
+If ANY price is shown without ৳ or BDT, the output is INVALID.
+If ANY button does not work, the output is INVALID.
+Match screenshots exactly.
+Output FULL CODE ONLY.
+No explanations.
+No summaries.

@@ -1,0 +1,76 @@
+--------------------------------------------------
+CATEGORY & PLAN STRUCTURE UPDATE (MANDATORY)
+--------------------------------------------------
+
+Minecraft Categories Behavior:
+- Minecraft (BDIX) and Minecraft (SG) MUST use the SAME plans and pricing.
+- Plans must be duplicated identically across both categories:
+  ANDESITE (2GB)
+  BEDROCK (3GB)
+  BRICKS (4GB)
+  COAL (5GB)
+  DIAMOND (6GB)
+  EMERALD (8GB)
+
+- Switching between BDIX and SG:
+  • Updates category label only
+  • Plans, specs, layout, and prices remain identical
+  • No empty or missing plans allowed
+
+--------------------------------------------------
+PLAN SPEC DISPLAY (VERY IMPORTANT)
+--------------------------------------------------
+
+On EVERY product card and Configure page:
+
+Display order MUST be exactly:
+
+1. CPU line (FIRST, above RAM):
+   Text:
+   CPU: Ryzen 9 7900X (5.4GHz)
+
+2. RAM line:
+   Example:
+   2 GB RAM
+   4 GB RAM
+   6 GB RAM
+
+3. Disk, cores, backup, ports, databases (unchanged)
+
+--------------------------------------------------
+FONT & TYPOGRAPHY RULE (STRICT)
+--------------------------------------------------
+
+CPU text styling MUST:
+- Use the SAME font family as other spec texts
+- Use the SAME font size as “2 GB RAM” line
+- Use the SAME font weight as other lower spec lines
+- NOT look like a heading
+- NOT be bolded differently
+- NOT use accent color
+
+CPU line must visually blend with the specification list,
+exactly like other lower texts shown in the screenshots.
+
+--------------------------------------------------
+CONSISTENCY RULE
+--------------------------------------------------
+
+- CPU line must appear:
+  • On product cards
+  • On Configure page spec list
+  • On Review & Checkout product details (if specs shown)
+
+- CPU text must NEVER be missing for any plan
+- CPU text must NEVER differ between BDIX and SG
+
+--------------------------------------------------
+FINAL VALIDATION
+--------------------------------------------------
+
+If:
+- Minecraft SG does not show the same plans as BDIX
+- CPU line is missing or placed below RAM
+- CPU font size does not match lower spec texts
+
+Then the output is INVALID.
